@@ -1,4 +1,4 @@
-FROM nginx/nginx-unprivileged:stable-trixie-perl
+FROM docker.io/nginx/nginx-unprivileged:stable-trixie-perl
 LABEL maintainer="oussama"
 ARG DOCUMENT_ROOT=/usr/share/nginx/html
 
